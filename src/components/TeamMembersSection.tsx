@@ -5,6 +5,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { MemberSummary, RoleFilter } from "@/contracts/member";
 import { fetchMembers } from "@/lib/api-client";
 import { MemberCard } from "@/components/MemberCard";
+import { MemberDetailModal } from "@/components/MemberDetailModal";
 
 interface TeamMembersSectionProps {
   onSelectMember?: (memberId: string) => void;
@@ -46,6 +47,7 @@ export function TeamMembersSection({
 }: TeamMembersSectionProps) {
   const [roleFilter] = useState<RoleFilter>("ALL");
   const [members, setMembers] = useState<MemberSummary[]>([]);
+  const [selectedMemberId, setSelectedMemberId] = useState<string | null>(null);
   const [status, setStatus] = useState<"loading" | "success" | "error">(
     "loading",
   );
@@ -88,6 +90,7 @@ export function TeamMembersSection({
   };
 
   const handleSelect = (memberId: string) => {
+    setSelectedMemberId(memberId);
     onSelectMember?.(memberId);
   };
 
@@ -167,6 +170,13 @@ export function TeamMembersSection({
           )}
         </div>
       </div>
+
+      {selectedMemberId && (
+        <MemberDetailModal
+          memberId={selectedMemberId}
+          onClose={() => setSelectedMemberId(null)}
+        />
+      )}
     </section>
   );
 }
