@@ -37,7 +37,7 @@ export function MemberCard({ member, onSelect }: MemberCardProps) {
             >
               {member.role}
             </span>
-            <h3 className="mt-1.5 truncate text-lg font-bold tracking-tight text-slate-900">
+            <h3 className="mt-1.5 text-base font-bold leading-snug tracking-tight text-slate-900">
               {member.fullName}
             </h3>
             <p className="text-xs font-medium text-slate-500">
