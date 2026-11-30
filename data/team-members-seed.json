@@ -1,0 +1,175 @@
+{
+  "team": {
+    "name": "AI Thực Chiến Team",
+    "slogan": "Xây dựng sản phẩm tinh gọn, chuẩn quy trình, bàn giao đúng hẹn.",
+    "about": "Đội ngũ 4 thành viên chuyên môn hóa toàn trình (PM, BA, FE, BE) phối hợp theo quy trình open-sdlc-skills — từ phân tích yêu cầu, thiết kế kiến trúc đến phát triển và kiểm chứng chất lượng end-to-end.",
+    "contactEmail": "khacthanh040106@gmail.com",
+    "ctaLabel": "Khám phá đội ngũ"
+  },
+  "members": [
+    {
+      "id": "member-pm",
+      "fullName": "Nguyễn Khắc Thành",
+      "role": "PM",
+      "roleTitle": "Product / Project Manager",
+      "avatarUrl": null,
+      "shortBio": "Định hướng phạm vi MVP, quản trị tiến độ sprint và kết nối nhịp nhàng giữa Stakeholder với đội ngũ BA, FE, BE.",
+      "skills": [
+        "Product Strategy",
+        "Agile / Scrum",
+        "MVP Scoping",
+        "GitHub Projects",
+        "Risk Management"
+      ],
+      "experience": [
+        {
+          "period": "2025 - Hiện tại",
+          "title": "Product / Project Manager — AI Thực Chiến Team",
+          "summary": "Chốt phạm vi MVP, xây dựng roadmap, phân bổ critical path và điều phối bàn giao sprint theo open-sdlc-skills."
+        },
+        {
+          "period": "2023 - 2025",
+          "title": "Associate Project Manager — Web Delivery",
+          "summary": "Quản lý tiến độ phát triển web app, tổ chức sprint planning/review và theo dõi tiêu chí bàn giao với khách hàng."
+        }
+      ],
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team (PM, BA, FE, BE)",
+          "role": "Product / Project Manager",
+          "description": "Chốt phạm vi MVP 6 user stories (P0), thiết lập backlog trên GitHub Projects #3, xác định đường găng triển khai và điều phối bàn giao giữa BA, FE, BE.",
+          "link": "https://github.com/NguyenThanh111/AI_Thuc_Chien"
+        }
+      ],
+      "contacts": {
+        "email": "khacthanh040106@gmail.com",
+        "githubUrl": "https://github.com/NguyenThanh111",
+        "linkedinUrl": null,
+        "portfolioUrl": null
+      }
+    },
+    {
+      "id": "member-ba",
+      "fullName": "Trần Minh Anh",
+      "role": "BA",
+      "roleTitle": "Business Analyst",
+      "avatarUrl": null,
+      "shortBio": "Chuyển hóa ý tưởng Stakeholder thành tài liệu SRS/PRD rõ ràng, Acceptance Criteria kiểm chứng được và Data Contract thống nhất.",
+      "skills": [
+        "SRS / PRD",
+        "User Story Mapping",
+        "Acceptance Criteria",
+        "API Contract Analysis",
+        "UAT Verification"
+      ],
+      "experience": [
+        {
+          "period": "2025 - Hiện tại",
+          "title": "Business Analyst — AI Thực Chiến Team",
+          "summary": "Làm rõ yêu cầu nghiệp vụ, chuẩn hóa bộ FR/NFR, quản lý Open Questions và phối hợp QA xác minh tiêu chí chấp nhận."
+        },
+        {
+          "period": "2023 - 2025",
+          "title": "Junior Business Analyst — Digital Products",
+          "summary": "Đặc tả luồng người dùng, vẽ wireframe/sequence và viết bộ tiêu chí nghiệm thu cho các ứng dụng web doanh nghiệp."
+        }
+      ],
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team (PM, BA, FE, BE)",
+          "role": "Business Analyst",
+          "description": "Phân tích user story thành tài liệu SRS đầy đủ (FR-01..FR-07, NFR-01..NFR-05), chốt Data Contract FE–BE và chuẩn hóa bộ AC kiểm chứng cho 6 P0 stories.",
+          "link": "https://github.com/NguyenThanh111/AI_Thuc_Chien"
+        }
+      ],
+      "contacts": {
+        "email": "khacthanh040106@gmail.com",
+        "githubUrl": "https://github.com/NguyenThanh111",
+        "linkedinUrl": null,
+        "portfolioUrl": null
+      }
+    },
+    {
+      "id": "member-fe",
+      "fullName": "Lê Hoàng Nam",
+      "role": "FE",
+      "roleTitle": "Frontend Developer",
+      "avatarUrl": null,
+      "shortBio": "Xây dựng giao diện web sạch, tải nhanh, tương thích đa thiết bị và xử lý mượt mọi trạng thái dữ liệu động (loading/error/empty).",
+      "skills": [
+        "TypeScript",
+        "React / Next.js",
+        "Tailwind CSS",
+        "Responsive UI",
+        "Accessibility (WCAG)"
+      ],
+      "experience": [
+        {
+          "period": "2025 - Hiện tại",
+          "title": "Frontend Developer — AI Thực Chiến Team",
+          "summary": "Phát triển giao diện người dùng hướng component, tích hợp REST API typed an toàn và tối ưu hiệu năng LCP trên Desktop & Mobile."
+        },
+        {
+          "period": "2023 - 2025",
+          "title": "Web Frontend Engineer",
+          "summary": "Xây dựng landing page, trang giới thiệu sản phẩm và dashboard tương tác cao với React, TypeScript và kiểm thử tự động."
+        }
+      ],
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team (PM, BA, FE, BE)",
+          "role": "Frontend Developer",
+          "description": "Thiết kế Hero/About section, lưới 4 thẻ thành viên tải động từ API, bộ lọc theo vai trò (All/PM/BA/FE/BE), modal hồ sơ chi tiết và giao diện responsive Desktop/Mobile.",
+          "link": "https://github.com/NguyenThanh111/AI_Thuc_Chien"
+        }
+      ],
+      "contacts": {
+        "email": "khacthanh040106@gmail.com",
+        "githubUrl": "https://github.com/NguyenThanh111",
+        "linkedinUrl": null,
+        "portfolioUrl": null
+      }
+    },
+    {
+      "id": "member-be",
+      "fullName": "Phạm Quốc Bảo",
+      "role": "BE",
+      "roleTitle": "Backend Developer",
+      "avatarUrl": null,
+      "shortBio": "Thiết kế cấu trúc dữ liệu mạch lạc, xây dựng REST API ổn định, chuẩn hóa validation và đảm bảo hiệu năng phản hồi nhanh.",
+      "skills": [
+        "Node.js / TypeScript",
+        "REST API Design",
+        "Schema Validation",
+        "PostgreSQL / JSON Seed",
+        "Automated Testing"
+      ],
+      "experience": [
+        {
+          "period": "2025 - Hiện tại",
+          "title": "Backend Developer — AI Thực Chiến Team",
+          "summary": "Thiết kế Data Contract, xây dựng API danh sách & chi tiết thành viên, xử lý mã lỗi chuẩn HTTP và viết contract/unit test."
+        },
+        {
+          "period": "2023 - 2025",
+          "title": "Backend Engineer — API Services",
+          "summary": "Phát triển các dịch vụ backend phục vụ web/mobile, tối ưu truy vấn dữ liệu và đảm bảo tính ổn định hệ thống."
+        }
+      ],
+      "featuredProjects": [
+        {
+          "name": "Profile Website giới thiệu Team (PM, BA, FE, BE)",
+          "role": "Backend Developer",
+          "description": "Xây dựng cấu trúc dữ liệu thành viên, bộ seed data chuẩn cho 4 vai trò và cung cấp API GET /api/members (hỗ trợ lọc ?role=) cùng GET /api/members/:id ổn định.",
+          "link": "https://github.com/NguyenThanh111/AI_Thuc_Chien"
+        }
+      ],
+      "contacts": {
+        "email": "khacthanh040106@gmail.com",
+        "githubUrl": "https://github.com/NguyenThanh111",
+        "linkedinUrl": null,
+        "portfolioUrl": null
+      }
+    }
+  ]
+}
