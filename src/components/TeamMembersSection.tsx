@@ -1,11 +1,12 @@
 "use client";
 
-import { AlertCircle, RefreshCw, Users } from "lucide-react";
+import { AlertCircle, RefreshCw, SearchX, Users } from "lucide-react";
 import { useCallback, useEffect, useState } from "react";
 import type { MemberSummary, RoleFilter } from "@/contracts/member";
 import { fetchMembers } from "@/lib/api-client";
 import { MemberCard } from "@/components/MemberCard";
 import { MemberDetailModal } from "@/components/MemberDetailModal";
+import { RoleFilterBar } from "@/components/RoleFilterBar";
 
 interface TeamMembersSectionProps {
   onSelectMember?: (memberId: string) => void;
@@ -45,7 +46,7 @@ function MemberCardSkeleton() {
 export function TeamMembersSection({
   onSelectMember,
 }: TeamMembersSectionProps) {
-  const [roleFilter] = useState<RoleFilter>("ALL");
+  const [roleFilter, setRoleFilter] = useState<RoleFilter>("ALL");
   const [members, setMembers] = useState<MemberSummary[]>([]);
   const [selectedMemberId, setSelectedMemberId] = useState<string | null>(null);
   const [status, setStatus] = useState<"loading" | "success" | "error">(
@@ -101,7 +102,7 @@ export function TeamMembersSection({
       className="scroll-mt-20 py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+        <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
           <div>
             <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-indigo-600">
               <Users className="h-4 w-4" aria-hidden="true" />
@@ -114,9 +115,13 @@ export function TeamMembersSection({
               4 vai trò chuyên môn — 1 quy trình thống nhất
             </h2>
             <p className="mt-2 max-w-2xl text-sm text-slate-600 sm:text-base">
-              Dữ liệu hồ sơ được tải trực tiếp từ Backend API. Nhấn vào từng
-              thành viên để xem kinh nghiệm, dự án tiêu biểu và kênh liên hệ.
+              Dữ liệu hồ sơ được tải trực tiếp từ Backend API. Lọc theo vai trò
+              hoặc nhấn vào từng thành viên để xem hồ sơ chi tiết.
             </p>
+          </div>
+
+          <div className="shrink-0">
+            <RoleFilterBar activeRole={roleFilter} onChange={setRoleFilter} />
           </div>
         </div>
 
@@ -157,7 +162,32 @@ export function TeamMembersSection({
             </div>
           )}
 
-          {status === "success" && (
+          {status === "success" && members.length === 0 && (
+            <div className="mx-auto max-w-xl rounded-2xl border border-slate-200 bg-white p-8 text-center shadow-sm">
+              <div className="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-slate-100 text-slate-500">
+                <SearchX className="h-6 w-6" aria-hidden="true" />
+              </div>
+              <h3 className="mt-4 text-base font-bold text-slate-900">
+                {roleFilter === "ALL"
+                  ? "Hiện chưa có thành viên nào"
+                  : `Chưa có thành viên nào thuộc vai trò ${roleFilter}`}
+              </h3>
+              <p className="mt-2 text-sm text-slate-600">
+                Thử chuyển bộ lọc sang tất cả để xem đầy đủ danh sách đội ngũ.
+              </p>
+              {roleFilter !== "ALL" && (
+                <button
+                  type="button"
+                  onClick={() => setRoleFilter("ALL")}
+                  className="mt-5 inline-flex items-center justify-center rounded-xl bg-indigo-600 px-5 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-indigo-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
+                >
+                  Xem tất cả thành viên
+                </button>
+              )}
+            </div>
+          )}
+
+          {status === "success" && members.length > 0 && (
             <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-4">
               {members.map((member) => (
                 <MemberCard
