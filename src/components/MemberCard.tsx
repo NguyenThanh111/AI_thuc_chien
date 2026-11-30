@@ -16,7 +16,8 @@ export function MemberCard({ member, onSelect }: MemberCardProps) {
   return (
     <article
       data-testid={`member-card-${member.role.toLowerCase()}`}
-      className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md"
+      onClick={() => onSelect(member.id)}
+      className="group relative flex h-full cursor-pointer flex-col overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-sm transition-all duration-200 hover:-translate-y-0.5 hover:border-indigo-300 hover:shadow-md"
     >
       <div
         aria-hidden="true"
@@ -66,7 +67,10 @@ export function MemberCard({ member, onSelect }: MemberCardProps) {
         <div className="mt-6 border-t border-slate-100 pt-4">
           <button
             type="button"
-            onClick={() => onSelect(member.id)}
+            onClick={(event) => {
+              event.stopPropagation();
+              onSelect(member.id);
+            }}
             className="inline-flex w-full items-center justify-center gap-1.5 rounded-xl bg-slate-900 px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-indigo-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-indigo-500 focus-visible:ring-offset-2"
           >
             <span>Xem chi tiết</span>
