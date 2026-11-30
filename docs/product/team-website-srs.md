@@ -232,13 +232,13 @@ Các câu hỏi đã chốt được chuyển vào mục **Decided** ở trên; 
 
 | Issue | Item Title | Status | Priority | Size | Role | Labels | Blocked by |
 | :---: | :--- | :---: | :---: | :---: | :---: | :--- | :--- |
-| `#1` | `[EPIC] SRS MVP — Website giới thiệu Team (PM, BA, FE, BE)` | `Todo` | `P0` | `L` | PM / BA | `epic`, `sprint`, `product`, `size:L` | Umbrella (Parent của `#2`–`#7`) |
-| `#2` | `[SRS-US-01] Backend API & Data Contract cho hồ sơ thành viên (BE)` | `Todo` | `P0` | `M` | BE | `enhancement`, `product`, `phase-1-flow`, `size:M` | `none` |
-| `#3` | `[SRS-US-02] Hiển thị tổng quan Team — Hero & About Section (FE)` | `Todo` | `P0` | `S` | FE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:S` | `none` |
-| `#4` | `[SRS-US-03] Danh sách 4 thẻ thành viên & tải dữ liệu động từ API (FE)` | `Todo` | `P0` | `M` | FE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:M` | `#2` |
-| `#5` | `[SRS-US-04] Xem hồ sơ chi tiết thành viên & kênh liên hệ (FE)` | `Todo` | `P0` | `M` | FE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:M` | `#2`, `#4` |
-| `#6` | `[SRS-US-05] Bộ lọc thành viên theo vai trò — All/PM/BA/FE/BE (FE)` | `Todo` | `P0` | `S` | FE / BE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:S` | `#4` |
-| `#7` | `[SRS-US-06] Tối ưu Responsive (Desktop/Mobile) & Kiểm chứng E2E MVP (FE/QA)` | `Todo` | `P0` | `S` | FE / QA | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:S` | `#3`, `#4`, `#5`, `#6` |
+| `#1` | `[EPIC] SRS MVP — Website giới thiệu Team (PM, BA, FE, BE)` | `Done` | `P0` | `L` | PM / BA | `epic`, `sprint`, `product`, `size:L` | Umbrella (Parent của `#2`–`#7`) |
+| `#2` | `[SRS-US-01] Backend API & Data Contract cho hồ sơ thành viên (BE)` | `Done` | `P0` | `M` | BE | `enhancement`, `product`, `phase-1-flow`, `size:M` | `none` (PR `#11`) |
+| `#3` | `[SRS-US-02] Hiển thị tổng quan Team — Hero & About Section (FE)` | `Done` | `P0` | `S` | FE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:S` | `none` (PR `#12`) |
+| `#4` | `[SRS-US-03] Danh sách 4 thẻ thành viên & tải dữ liệu động từ API (FE)` | `Done` | `P0` | `M` | FE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:M` | `#2` (PR `#13`) |
+| `#5` | `[SRS-US-04] Xem hồ sơ chi tiết thành viên & kênh liên hệ (FE)` | `Done` | `P0` | `M` | FE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:M` | `#2`, `#4` (PR `#14`) |
+| `#6` | `[SRS-US-05] Bộ lọc thành viên theo vai trò — All/PM/BA/FE/BE (FE)` | `Done` | `P0` | `S` | FE / BE | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:S` | `#4` (PR `#15`) |
+| `#7` | `[SRS-US-06] Tối ưu Responsive (Desktop/Mobile) & Kiểm chứng E2E MVP (FE/QA)` | `Done` | `P0` | `S` | FE / QA | `enhancement`, `product`, `phase-1-flow`, `needs-verification`, `size:S` | `#3`, `#4`, `#5`, `#6` (PR `#16`) |
 | `#8` | `[SRS-US-07] [P1] Form gửi tin nhắn liên hệ trực tiếp` | `Todo` | `P1` | `M` | FE / BE | `enhancement`, `product`, `phase-2-optimize`, `size:M` | `none` (Sau MVP) |
 | `#9` | `[SRS-US-08] [P1] Mục Dự án tiêu biểu của Team (Team Portfolio)` | `Todo` | `P1` | `M` | FE / BE | `enhancement`, `product`, `phase-2-optimize`, `size:M` | `none` (Sau MVP) |
 | `#10` | `[SRS-US-09] [P2] Trang quản trị (Admin CMS) cập nhật hồ sơ thành viên` | `Todo` | `P2` | `L` | FE / BE | `enhancement`, `product`, `later-phase`, `size:L` | `#2` (Sau MVP) |
